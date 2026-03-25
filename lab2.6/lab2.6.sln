@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "lab2.6", "lab2.6.vcxproj", "{CAF68D07-2ABD-484B-8F1C-4216F6609136}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UnitTest1", "..\UnitTest1\UnitTest1.vcxproj", "{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Debug|x64.ActiveCfg = Debug|x64
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Debug|x64.Build.0 = Debug|x64
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Debug|x86.ActiveCfg = Debug|Win32
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Debug|x86.Build.0 = Debug|Win32
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Release|x64.ActiveCfg = Release|x64
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Release|x64.Build.0 = Release|x64
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Release|x86.ActiveCfg = Release|Win32
+		{CAF68D07-2ABD-484B-8F1C-4216F6609136}.Release|x86.Build.0 = Release|Win32
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Debug|x64.ActiveCfg = Debug|x64
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Debug|x64.Build.0 = Debug|x64
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Debug|x86.ActiveCfg = Debug|Win32
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Debug|x86.Build.0 = Debug|Win32
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Release|x64.ActiveCfg = Release|x64
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Release|x64.Build.0 = Release|x64
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Release|x86.ActiveCfg = Release|Win32
+		{F35937C6-AAAF-4EEB-BE7B-6C165E89C726}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
